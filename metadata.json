@@ -1,0 +1,5 @@
+{
+  "name": "Django Code Reviewer AI",
+  "description": "An AI-powered tool that reviews your Django Python code, providing detailed feedback on quality, performance, security, and best practices using the Gemini API.",
+  "requestFramePermissions": []
+}
